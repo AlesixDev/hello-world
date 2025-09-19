@@ -1,0 +1,3 @@
+service HelloWorldService {
+    string sayHello()
+}

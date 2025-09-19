@@ -1,0 +1,6 @@
+class HelloWorld extends Object;
+
+function PostBeginPlay()
+{
+    Log("Hello, World!");
+}

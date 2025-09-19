@@ -1,0 +1,3 @@
+main {
+    println@Console("Hello, World!")()
+}

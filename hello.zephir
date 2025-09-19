@@ -1,0 +1,9 @@
+namespace HelloWorld;
+
+class Hello
+{
+    public function world() -> string
+    {
+        return "Hello, World!";
+    }
+}

@@ -1,0 +1,6 @@
+"Hello World" by Anonymous
+
+The Laboratory is a room. "A sterile room."
+
+When play begins:
+    say "Hello, World!"

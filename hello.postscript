@@ -1,0 +1,4 @@
+/Helvetica 12 selectfont
+72 720 moveto
+(Hello, World!) show
+showpage
